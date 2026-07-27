@@ -66,8 +66,9 @@ sudo nano /var/www/html/index.html
 
 Azure-Nginx-Web-Hosting/
 │
-├── README.md
-└── index.html
+(a.)README.md
+(b.) screenshots
+(c.)index.html
 
 
 ## Output
