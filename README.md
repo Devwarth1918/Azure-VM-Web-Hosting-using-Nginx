@@ -76,7 +76,7 @@ Azure-Nginx-Web-Hosting/
 Open your browser and visit:
 
 
-http://<Public-IP>
+http://104.214.170.74
 
 
 Your custom HTML webpage will be displayed.
